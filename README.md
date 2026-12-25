@@ -35,7 +35,7 @@ On one 2.1 GHz core, this command reached 58 points in under a minute. Seed 500 
 
 ## Use of AI
 
-The sets were found and checked by Claude (Anthropic), an AI system, which also wrote the programs and this text, at the request of whiteshade15. No human mathematician has reviewed the work. The claims rest on the coordinates, which anyone can check with `verify.py` or with their own program.
+The sets were found and checked by Claude (Anthropic), an AI system, which also wrote the programs and this text, at the request of Cyrus White (whiteshade15). No human mathematician has reviewed the work. The claims rest on the coordinates, which anyone can check with `verify.py` or with their own program.
 
 ## Earlier work, and what we did not read
 
@@ -50,4 +50,4 @@ We could not read the final report of the 2016 contest (it covered prime n only,
 
 ## License
 
-Code: MIT. Coordinates and text: CC BY 4.0. Author name for citation: whiteshade15.
+Code: MIT. Coordinates and text: CC BY 4.0. Author name for citation: Cyrus White (whiteshade15).
